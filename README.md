@@ -3,9 +3,9 @@
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
 </h1>
 
-<p align="center">
+<!-- <p align="center">
   <em>A developer passionate about creating elegant UIs and solving real-world problems through code.</em>
-</p>
+</p> -->
 
 <p align="center">
   <a href="https://instagram.com/sohaaa.2004" target="_blank">
@@ -25,7 +25,9 @@
 ---
 
 ### 💫 About Me:
--🔭  Currently pursuing B.Tech. in CSE with a minor in Accounting & Finance<br>-🌱 Continuously learning and growing in Full Stack Development, Machine Learning, and Cloud Technologies<br>-💬 Ask me about Next.js, React.js, MongoDB or anything related to Full Stack Web Development<br>-✨ Fun Fact: I love creating elegant UIs and solving real-world problems through code
+-  Computer Science graduate with hands-on internship experience in Data Science and Web Development<br>
+-  Possess a strong foundation in programming, analytical thinking, and problem-solving.<br>
+-  Enthusiastic about learning new technologies, taking on challenges, and growing as a technology professional.
 
 ---
 
